@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="description" content="Тёплый дом — кофейня с ароматным кофе, завтраками и десертами в самом сердце города.">
+  <title>Тёплый дом — кофейня, где хорошо</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Тёплый дом — главная"><span class="brand-mark">тд</span><span>тёплый<br>дом<span class="brand-dot">.</span></span></a>
+    <nav class="nav" aria-label="Основная навигация"><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#visit">Как нас найти</a></nav>
+    <button class="account-button" id="account-open"><span class="account-icon">↗</span><span id="account-label">Войти</span></button>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy"><p class="eyebrow"><span></span> КОФЕЙНЯ У ДОМА · С 2018 ГОДА</p><h1>Здесь можно<br>выдохнуть<span class="accent">.</span></h1><p class="hero-text">Хороший кофе, тёплый хлеб и люди, которым рады. Заходи — мы уже поставили чайник.</p><div class="hero-actions"><a class="button button-dark" href="#menu">Заглянуть в меню <span>↘</span></a><span class="open-note"><span class="live-dot"></span> Сегодня открыты до 21:00</span></div><div class="hero-stamp"><span>с любовью<br>к каждому<br>глотку</span><b>✳</b></div></div>
+      <div class="hero-photo"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1500&q=85" alt="Солнечная уютная кофейня с деревянной мебелью"><div class="photo-caption"><span>Найди своё место</span><span>55°45′ С · 37°37′ В</span></div><span class="photo-flower">✳</span></div>
+    </section>
+    <section class="ticker" aria-label="Наши принципы"><div>КОФЕ С ХАРАКТЕРОМ <span>✳</span> ЕДА С ЗАБОТОЙ <span>✳</span> МЕСТО ДЛЯ СВОИХ <span>✳</span> КОФЕ С ХАРАКТЕРОМ <span>✳</span> ЕДА С ЗАБОТОЙ <span>✳</span></div></section>
+    <section class="menu-section section-wrap" id="menu"><div class="section-heading"><div><p class="eyebrow">ЧТО-ТО ВКУСНОЕ</p><h2>Маленькие<br>радости<span class="accent">.</span></h2></div><p class="section-intro">Готовим не спеша, выбираем продукты с душой. Вот наши любимцы — а всё меню найдётся за стойкой.</p></div><div class="menu-grid">
+      <article class="menu-card"><div class="menu-image"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=850&q=80" alt="Капучино с латте-артом" loading="lazy"><span class="menu-tag">ХИТ</span></div><div class="menu-meta"><h3>Капучино «Обнимашка»</h3><span>220 ₽</span></div><p>Двойной эспрессо, молоко и щепотка заботы</p></article>
+      <article class="menu-card"><div class="menu-image"><img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=850&q=80" alt="Свежий завтрак с тостом и ягодами" loading="lazy"><span class="menu-tag tag-green">С УТРА</span></div><div class="menu-meta"><h3>Тост «Доброе утро»</h3><span>390 ₽</span></div><p>Авокадо, яйцо пашот, зелень на хлебе из нашей печи</p></article>
+      <article class="menu-card"><div class="menu-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=850&q=80" alt="Шоколадный торт на тарелке" loading="lazy"></div><div class="menu-meta"><h3>Брауни «Ещё кусочек»</h3><span>260 ₽</span></div><p>Тёмный шоколад, грецкий орех и совсем не много соли</p></article>
+    </div><a class="text-link" href="#visit">А что ещё есть? Приходи посмотреть <span>↗</span></a></section>
+    <section class="about-section" id="about"><div class="about-photo"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85" alt="Бариста готовит свежий кофе" loading="lazy"><span class="image-note">Сварено с теплом ☕</span></div><div class="about-copy"><p class="eyebrow">НЕ ПРОСТО КОФЕ</p><h2>Своим —<br>всегда рады<span class="accent">.</span></h2><p>Мы открыли «Тёплый дом», чтобы в городе было место, куда не нужно спешить. Где запомнят твой любимый кофе, нальют воды собаке и спросят, как дела — и правда послушают.</p><p>Зёрна обжариваем в Петербурге, булочки печём каждое утро, а двери держим открытыми для всех.</p><a href="#visit" class="text-link">История нашего места <span>↗</span></a><div class="about-sign">с теплом, команда тд <span>♡</span></div></div></section>
+    <section class="visit-section section-wrap" id="visit"><div><p class="eyebrow">МЫ РЯДОМ</p><h2>Заходи<br>на огонёк<span class="accent">.</span></h2></div><div class="visit-details"><div><span>АДРЕС</span><p>ул. Поварская, 12<br>Москва, 121069</p></div><div><span>ЧАСЫ РАБОТЫ</span><p>Каждый день<br>08:00 — 21:00</p></div><a class="button button-dark" href="https://maps.google.com/?q=ул.+Поварская,+12,+Москва" target="_blank" rel="noreferrer">Построить маршрут <span>↗</span></a></div><div class="visit-doodle">✳</div></section>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">тд</span><span>тёплый<br>дом<span class="brand-dot">.</span></span></a><span>Кофе, люди и немного волшебства.</span><a href="https://instagram.com" target="_blank" rel="noreferrer">Мы в соцсетях ↗</a><small>© 2026 · Сделано с теплом</small></footer>
+  <div class="modal-backdrop" id="auth-modal" hidden><section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title"><button class="modal-close" id="modal-close" aria-label="Закрыть">×</button><p class="eyebrow">РАДЫ ТЕБЯ ВИДЕТЬ</p><h2 id="auth-title">Войти в свой<br>дом<span class="accent">.</span></h2><div class="auth-tabs"><button class="auth-tab active" data-mode="login">Вход</button><button class="auth-tab" data-mode="register">Регистрация</button></div><form id="auth-form"><label id="name-field" hidden>Как тебя зовут<input name="name" autocomplete="name" minlength="2" maxlength="60" placeholder="Например, Аня"></label><label>Электронная почта<input name="email" type="email" autocomplete="email" required placeholder="hello@example.com"></label><label>Пароль<input name="password" type="password" autocomplete="current-password" minlength="8" required placeholder="Не меньше 8 символов"></label><p class="form-message" id="form-message" role="status"></p><button class="button button-dark submit-button" type="submit">Войти <span>↗</span></button></form><p class="privacy-note">Твои данные остаются только для входа в аккаунт.</p></section></div>
+</body>
+</html>
